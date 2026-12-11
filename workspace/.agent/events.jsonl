@@ -159,3 +159,12 @@
 {"timestamp": "2026-12-11T11:23:07.968453Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "fc36446973fe24097b4f24a91071e4d1d2306fa2"}}
 {"timestamp": "2026-12-11T11:23:07.969281Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
 {"timestamp": "2026-12-11T21:41:53.845471Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T21:41:55.712996Z", "type": "git_rollback", "data": {"target": "e59ec65c8df34a660252b39b4b8919c6e7c8678e", "output": "HEAD is now at e59ec65 Initial commit for sample.py"}}
+{"timestamp": "2026-12-11T21:44:50.515758Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T21:44:50.519221Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-11T21:44:50.519970Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-11T21:44:50.613073Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_e2e_01", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
+{"timestamp": "2026-12-11T21:44:50.614090Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-11T21:44:50.619980Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-11T21:44:50.620791Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-11T21:44:50.991925Z", "type": "git_commit_error", "data": {"message": "Initial commit for sample.py", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
