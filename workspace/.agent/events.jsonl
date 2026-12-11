@@ -45,3 +45,5 @@
 {"timestamp": "2026-12-11T08:14:24.683332Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
 {"timestamp": "2026-12-11T08:14:24.959869Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_e2e_01", "commit_hash": "c3c9e8591a2237e632247c2d169ef55f0939d6aa"}}
 {"timestamp": "2026-12-11T08:14:24.960352Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-11T08:14:25.447162Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "f04b84e1413559d4fe81c1539c06b660abd9ccb1"}}
+{"timestamp": "2026-12-11T08:14:25.447912Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}

@@ -1,0 +1,28 @@
+providers:
+  - name: "mock-reasoning-model"
+    capabilities: ["reasoning", "complex"]
+    provider: "mock"
+    model_id: "mock-deepseek-r1"
+    cost_per_1k_tokens: 0.0
+    context_window: 64000
+    endpoint: "local://mock"
+
+  - name: "mock-code-model"
+    capabilities: ["code", "fast"]
+    provider: "mock"
+    model_id: "mock-claude-3-5-sonnet"
+    cost_per_1k_tokens: 0.0
+    context_window: 128000
+    endpoint: "local://mock"
+
+  - name: "mock-cheap-model"
+    capabilities: ["cheap", "fast"]
+    provider: "mock"
+    model_id: "mock-gpt-4o-mini"
+    cost_per_1k_tokens: 0.0
+    context_window: 16000
+    endpoint: "local://mock"
+
+routing_rules:
+  default_capability: "code"
+  fallback_order: ["code", "reasoning", "cheap", "fast"]

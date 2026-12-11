@@ -1,0 +1,23 @@
+# .env dosyaları ve hassas anahtarlar
+.env
+*.env
+!.env.example
+
+# Python önbellek ve derleme dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Agent ve çalışma zamanı geçici kilit/olay dosyaları
+.agent/events.jsonl
+workspace/.agent/events.jsonl
+workspace/.git/
+workspace/.DS_Store
+
+# İşletim sistemi ve editör kalıntıları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
