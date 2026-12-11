@@ -59,3 +59,10 @@
 {"timestamp": "2026-12-11T09:07:22.934295Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
 {"timestamp": "2026-12-11T09:07:23.476772Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "e1bb0996113855e1c9f6d262b32a978d4ab56005"}}
 {"timestamp": "2026-12-11T09:07:23.477659Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-11T09:07:24.177641Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "8dae7eaf8de829354e46bed9b84ba5973db358d6"}}
+{"timestamp": "2026-12-11T09:07:24.178427Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-11T09:08:46.988057Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T09:08:47.004864Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-11T09:08:47.021615Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
+{"timestamp": "2026-12-11T09:08:47.107637Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-11T09:08:47.127435Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
