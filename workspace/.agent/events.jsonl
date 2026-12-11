@@ -53,3 +53,5 @@
 {"timestamp": "2026-12-11T09:07:22.179069Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
 {"timestamp": "2026-12-11T09:07:22.180111Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
 {"timestamp": "2026-12-11T09:07:22.198625Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
+{"timestamp": "2026-12-11T09:07:22.298634Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_faz4_01", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
+{"timestamp": "2026-12-11T09:07:22.299864Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
