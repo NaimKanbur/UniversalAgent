@@ -48,3 +48,8 @@
 {"timestamp": "2026-12-11T08:14:25.447162Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "f04b84e1413559d4fe81c1539c06b660abd9ccb1"}}
 {"timestamp": "2026-12-11T08:14:25.447912Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
 {"timestamp": "2026-12-11T09:07:16.208614Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T09:07:17.087739Z", "type": "git_commit", "data": {"message": "Initial commit for sample.py", "commit_hash": "374b7e7dfad344113b01f925a1a752854eef1efc"}}
+{"timestamp": "2026-12-11T09:07:22.082051Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-11T09:07:22.179069Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-11T09:07:22.180111Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
+{"timestamp": "2026-12-11T09:07:22.198625Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
