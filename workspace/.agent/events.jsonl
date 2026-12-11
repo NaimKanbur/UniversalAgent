@@ -85,3 +85,8 @@
 {"timestamp": "2026-12-11T09:12:35.873710Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
 {"timestamp": "2026-12-11T09:12:35.949035Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_e2e_01", "commit_hash": "7455b671c7faac74ff49d9f6556499357f643f85"}}
 {"timestamp": "2026-12-11T09:12:35.950435Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
+{"timestamp": "2026-12-11T09:12:37.384407Z", "type": "git_commit_error", "data": {"message": "Task task_e2e_01 completed successfully", "error": ""}}
+{"timestamp": "2026-12-11T09:12:37.385531Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-11T09:12:37.556435Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "2505a888db28bf7026c10696e7dcd07a7d178969"}}
+{"timestamp": "2026-12-11T09:12:37.557234Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-11T09:13:41.596645Z", "type": "test_event", "data": {"detail": "faz1 test"}}
