@@ -71,3 +71,13 @@
 {"timestamp": "2026-12-11T09:08:47.670694Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
 {"timestamp": "2026-12-11T09:08:47.731888Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_e2e_01", "commit_hash": "6bc6d625ec4d01e129afb70c5d806e3f1d228521"}}
 {"timestamp": "2026-12-11T09:08:47.732733Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
+{"timestamp": "2026-12-11T09:08:48.774138Z", "type": "git_commit_error", "data": {"message": "Task task_e2e_01 completed successfully", "error": ""}}
+{"timestamp": "2026-12-11T09:08:48.775755Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-11T09:08:48.892383Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "31d2b2bd46987fa0404999574a3c03468ca83c9a"}}
+{"timestamp": "2026-12-11T09:08:48.893387Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-11T09:12:34.561335Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T09:12:34.618310Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-11T09:12:34.668014Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
+{"timestamp": "2026-12-11T09:12:34.882270Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-11T09:12:34.900335Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
+{"timestamp": "2026-12-11T09:12:35.052646Z", "type": "git_commit_error", "data": {"message": "Initial commit for sample.py", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
