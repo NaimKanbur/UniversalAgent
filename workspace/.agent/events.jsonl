@@ -133,3 +133,10 @@
 {"timestamp": "2026-12-11T11:01:10.354821Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_faz4_01", "error": ""}}
 {"timestamp": "2026-12-11T11:01:10.356040Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
 {"timestamp": "2026-12-11T11:01:10.409468Z", "type": "git_commit", "data": {"message": "Initial commit for sample.py", "commit_hash": "0a409135841940308817cb36aabc1a87546392ec"}}
+{"timestamp": "2026-12-11T11:01:11.205041Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "fd45234f288a892bb1a5ca9b4f591c3c060d3abf"}}
+{"timestamp": "2026-12-11T11:01:11.206017Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-11T11:01:11.411047Z", "type": "git_commit_error", "data": {"message": "Task task_faz4_01 completed successfully", "error": ""}}
+{"timestamp": "2026-12-11T11:01:11.412127Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-11T11:11:22.599034Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T11:11:22.625910Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-11T11:11:22.626273Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
