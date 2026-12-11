@@ -94,3 +94,11 @@
 {"timestamp": "2026-12-11T09:13:45.557694Z", "type": "test_event", "data": {"detail": "faz1 test"}}
 {"timestamp": "2026-12-11T09:13:45.605406Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
 {"timestamp": "2026-12-11T09:13:45.606607Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-11T09:13:48.411574Z", "type": "git_rollback", "data": {"target": "fc4e1ba0da2ce3eb5efcd155509902bde2492557", "output": "HEAD is now at fc4e1ba Initial commit for sample.py"}}
+{"timestamp": "2026-12-11T09:13:49.029600Z", "type": "git_commit_error", "data": {"message": "Task task_e2e_01 completed successfully", "error": ""}}
+{"timestamp": "2026-12-11T09:13:49.030932Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-11T09:19:28.840006Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T09:19:28.858231Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-11T09:19:28.858977Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-11T09:19:28.935406Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-11T09:19:28.935753Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
