@@ -181,3 +181,8 @@
 {"timestamp": "2026-12-11T22:01:16.463005Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
 {"timestamp": "2026-12-11T22:01:16.503719Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
 {"timestamp": "2026-12-11T22:01:16.505011Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-11T22:01:17.605845Z", "type": "git_commit_error", "data": {"message": "Initial commit for sample.py", "error": "fatal: cannot lock ref 'HEAD': is at 049ee4a9f67e7bd9b351f407f217c9bbe837e8b8 but expected 21da5fa130ef9a21ad2b00246d461efee58e16af\n"}}
+{"timestamp": "2026-12-11T22:01:17.632875Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_e2e_01", "error": ""}}
+{"timestamp": "2026-12-11T22:01:17.634016Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-11T22:01:17.785680Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_faz4_01", "commit_hash": "049ee4a9f67e7bd9b351f407f217c9bbe837e8b8"}}
+{"timestamp": "2026-12-11T22:01:17.787628Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
