@@ -55,3 +55,7 @@
 {"timestamp": "2026-12-11T09:07:22.198625Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
 {"timestamp": "2026-12-11T09:07:22.298634Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_faz4_01", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
 {"timestamp": "2026-12-11T09:07:22.299864Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
+{"timestamp": "2026-12-11T09:07:22.933687Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_e2e_01", "commit_hash": "ba36bb4eba79f9f88faaa4318886b2ce783a6d55"}}
+{"timestamp": "2026-12-11T09:07:22.934295Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
+{"timestamp": "2026-12-11T09:07:23.476772Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "e1bb0996113855e1c9f6d262b32a978d4ab56005"}}
+{"timestamp": "2026-12-11T09:07:23.477659Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
