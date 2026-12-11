@@ -3,14 +3,15 @@
 ## 📊 Genel Proje Durumu
 - **Tamamlanan Görevler:** 0
 - **Devam Eden Görevler:** 1
-- **Kilitli Dosyalar (`@LOCKED` / Kilitli):** 1
-- **Toplam Harcanan Token:** 131
-- **Sistem Durumu:** `EXECUTING`
+- **Kilitli Dosyalar (`@LOCKED` / Kilitli):** 2
+- **Toplam Harcanan Token:** 116
+- **Sistem Durumu:** `VERIFYING`
 
 ## 📋 Görev Tablosu
 | Görev ID | Açıklama / Hedef | Sorumlu Model | Harcanan Token | Durum |
 | :--- | :--- | :--- | :--- | :--- |
-| `task_faz4_01` | Test progress summary and hierarchy orchestration | Gemini Manager / Groq Worker | 131 | **EXECUTING** |
+| `task_e2e_01` | Verify math calculation | Gemini Manager / Groq Worker | 116 | **VERIFYING** |
 
 ## 🔒 Son Yapılan Değişiklikler & Kilitli Dosyalar (`@LOCKED`)
+- `@LOCKED` Kilitli Dosya: `core_config.py`
 - `@LOCKED` Kilitli Dosya: `PROGRESS_SUMMARY.md`
