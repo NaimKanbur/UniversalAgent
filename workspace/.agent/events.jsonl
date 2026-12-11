@@ -140,3 +140,10 @@
 {"timestamp": "2026-12-11T11:11:22.599034Z", "type": "test_event", "data": {"detail": "faz1 test"}}
 {"timestamp": "2026-12-11T11:11:22.625910Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
 {"timestamp": "2026-12-11T11:11:22.626273Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-11T11:11:23.466281Z", "type": "git_rollback", "data": {"target": "b9c715cd55b72bcab02c86bc5f3aefa8d7312d69", "output": "HEAD is now at b9c715c Pre-execution commit for task task_e2e_01"}}
+{"timestamp": "2026-12-11T11:11:23.672402Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "98a96aefd98d3793817e422373200ada1f0609dd"}}
+{"timestamp": "2026-12-11T11:11:23.673339Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-11T11:11:24.100362Z", "type": "git_commit_error", "data": {"message": "Task task_e2e_01 completed successfully", "error": ""}}
+{"timestamp": "2026-12-11T11:11:24.101563Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-11T11:13:41.258790Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T11:13:41.265123Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
