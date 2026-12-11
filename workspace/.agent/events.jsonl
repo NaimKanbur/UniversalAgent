@@ -117,3 +117,8 @@
 {"timestamp": "2026-12-11T09:36:30.965596Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
 {"timestamp": "2026-12-11T09:36:31.762568Z", "type": "git_commit_error", "data": {"message": "Task task_e2e_01 completed successfully", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
 {"timestamp": "2026-12-11T09:36:31.763605Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-11T09:36:31.849784Z", "type": "git_rollback", "data": {"target": "5349a74724e6cb12be75415df5f50934092848fa", "output": "HEAD is now at 5349a74 Pre-execution commit for task task_e2e_01"}}
+{"timestamp": "2026-12-11T09:36:32.461794Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "f8fe75bd9caafaa4b503597ab1e809232bb4fb68"}}
+{"timestamp": "2026-12-11T09:36:32.463096Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-11T10:54:05.551334Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-11T10:54:05.583512Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
