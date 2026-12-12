@@ -1,2 +1,0 @@
-# @LOCKED
-DEBUG = True
