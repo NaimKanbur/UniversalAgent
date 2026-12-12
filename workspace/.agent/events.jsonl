@@ -211,3 +211,11 @@
 {"timestamp": "2026-12-12T20:45:05.943468Z", "type": "git_commit_error", "data": {"message": "Initial commit for sample.py", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
 {"timestamp": "2026-12-12T20:45:06.182751Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
 {"timestamp": "2026-12-12T20:45:06.183425Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-12T20:45:07.523850Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_e2e_01", "error": ""}}
+{"timestamp": "2026-12-12T20:45:07.524438Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-12T20:45:07.789700Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_faz4_01", "commit_hash": "a3fbd52f3ccfa7df9459ef49f30d9214c3cdda37"}}
+{"timestamp": "2026-12-12T20:45:07.790193Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-12T20:45:07.790686Z", "type": "verification_failed", "data": {"step": 1, "error": "Test Çalıştırılamadı (Bütünlük İhlali): Verifikasyon Hatası: Test dosyası bulunamadı: C:\\Users\\Paprika\\Desktop\\UniversalAgent\\workspace\\test_summary_dummy.py", "dead_loop": false}}
+{"timestamp": "2026-12-12T20:45:07.791002Z", "type": "agent_execution_step", "data": {"step": 2, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-12T20:45:07.791342Z", "type": "verification_failed", "data": {"step": 2, "error": "Test Çalıştırılamadı (Bütünlük İhlali): Verifikasyon Hatası: Test dosyası bulunamadı: C:\\Users\\Paprika\\Desktop\\UniversalAgent\\workspace\\test_summary_dummy.py", "dead_loop": false}}
+{"timestamp": "2026-12-12T20:45:07.804278Z", "type": "task_failed", "data": {"reason": "max_steps_reached"}}
