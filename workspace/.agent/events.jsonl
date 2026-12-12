@@ -257,3 +257,8 @@
 {"timestamp": "2026-12-12T21:11:29.431597Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
 {"timestamp": "2026-12-12T21:11:29.453077Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_e2e_01", "commit_hash": "083ffa79f5e9560ee37fa5aa7decfd65a91f3d87"}}
 {"timestamp": "2026-12-12T21:11:29.453542Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-12T21:11:29.960921Z", "type": "git_commit_error", "data": {"message": "Task task_e2e_01 completed successfully", "error": "fatal: cannot lock ref 'HEAD': is at c369fc1c75b96cbcd35a04153ba40dc48a9f8041 but expected 083ffa79f5e9560ee37fa5aa7decfd65a91f3d87\n"}}
+{"timestamp": "2026-12-12T21:11:29.961556Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-12T21:11:30.027960Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "c369fc1c75b96cbcd35a04153ba40dc48a9f8041"}}
+{"timestamp": "2026-12-12T21:11:30.028333Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-12T21:13:17.876446Z", "type": "test_event", "data": {"detail": "faz1 test"}}
