@@ -219,3 +219,7 @@
 {"timestamp": "2026-12-12T20:45:07.791002Z", "type": "agent_execution_step", "data": {"step": 2, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
 {"timestamp": "2026-12-12T20:45:07.791342Z", "type": "verification_failed", "data": {"step": 2, "error": "Test Çalıştırılamadı (Bütünlük İhlali): Verifikasyon Hatası: Test dosyası bulunamadı: C:\\Users\\Paprika\\Desktop\\UniversalAgent\\workspace\\test_summary_dummy.py", "dead_loop": false}}
 {"timestamp": "2026-12-12T20:45:07.804278Z", "type": "task_failed", "data": {"reason": "max_steps_reached"}}
+{"timestamp": "2026-12-12T20:45:10.267687Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "da6473797397e3814860359d852ed55759ef4511"}}
+{"timestamp": "2026-12-12T20:45:10.268215Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-12T20:45:58.398210Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-12T20:45:58.398834Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
