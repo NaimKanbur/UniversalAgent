@@ -385,3 +385,4 @@
 {"timestamp": "2026-12-12T22:49:42.592436Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
 {"timestamp": "2026-12-12T22:49:42.634333Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
 {"timestamp": "2026-12-12T22:49:42.634832Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-12T22:49:43.865673Z", "type": "git_rollback", "data": {"target": "a7302884636057449220b8130d9d8e9877285661", "output": "HEAD is now at a730288 Initial commit for sample.py"}}
