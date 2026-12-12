@@ -346,3 +346,11 @@
 {"timestamp": "2026-12-12T22:24:25.162494Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
 {"timestamp": "2026-12-12T22:26:53.226889Z", "type": "test_event", "data": {"detail": "faz1 test"}}
 {"timestamp": "2026-12-12T22:26:53.230871Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-12T22:26:53.876303Z", "type": "git_rollback", "data": {"target": "383e6e864e471b5fa78ba4524123c7fe39d49c4e", "output": "HEAD is now at 383e6e8 Initial commit for sample.py"}}
+{"timestamp": "2026-12-12T22:33:14.817681Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-12T22:33:14.826299Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-12T22:33:14.826964Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-12T22:33:14.875413Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_e2e_01", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
+{"timestamp": "2026-12-12T22:33:14.876001Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-12T22:33:14.883929Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-12T22:33:14.884587Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
