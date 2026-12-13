@@ -951,3 +951,5 @@
 {"timestamp": "2026-12-13T23:19:22.350189Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
 {"timestamp": "2026-12-13T23:19:24.232604Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
 {"timestamp": "2026-12-13T23:19:24.233066Z", "type": "agent_planning", "data": {"response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T23:19:24.716922Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_faz4_01", "commit_hash": "2137304b0831bb8ee71d5ceb698b714f55c4667d"}}
+{"timestamp": "2026-12-13T23:19:24.717398Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
