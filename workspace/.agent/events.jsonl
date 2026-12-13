@@ -724,3 +724,6 @@
 {"timestamp": "2026-12-13T21:29:47.027783Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "43fa8edef9703c35760e893e6b542d3cb86b742d"}}
 {"timestamp": "2026-12-13T21:29:47.028250Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
 {"timestamp": "2026-12-13T21:33:27.787222Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-13T21:33:28.369181Z", "type": "git_rollback", "data": {"target": "ae4feafff2a88e134b5eee24dd683961e9c59fb6", "output": "HEAD is now at ae4feaf Initial commit for sample.py"}}
+{"timestamp": "2026-12-13T21:33:28.689596Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-13T21:33:28.690180Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
