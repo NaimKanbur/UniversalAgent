@@ -873,3 +873,7 @@
 {"timestamp": "2026-12-13T22:47:03.228091Z", "type": "agent_planning", "data": {"response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
 {"timestamp": "2026-12-13T22:47:03.526126Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_faz4_01", "commit_hash": "5b9219b230c58e45dc725b2bc85cc301d9c74873"}}
 {"timestamp": "2026-12-13T22:47:03.526426Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T22:47:03.878075Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "80ce53f759bb1eff156d1e719af4662787a79e8c"}}
+{"timestamp": "2026-12-13T22:47:03.878354Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-13T22:47:40.198235Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-13T22:47:40.198589Z", "type": "agent_planning", "data": {"response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
