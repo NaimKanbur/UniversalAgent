@@ -3,29 +3,35 @@
 
 import os
 import json
+import threading
 import subprocess
 from pathlib import Path
 from http.server import HTTPServer, SimpleHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs
 
-from kernel.router import ModelRouter
+from kernel.router import ModelRouter, load_env
 from kernel.memory import ASTSymbolExtractor
 from kernel.contract import TaskContract, TaskState
 from kernel.orchestrator import Orchestrator
 from kernel.policy import PolicyEngine
 from kernel.journal import Journal
 
+# Sunucu modülü yüklenirken proje kök dizinindeki .env dosyasını kesin olarak yükle
+ROOT_DIR = Path(__file__).resolve().parent
+load_env(ROOT_DIR / ".env")
+
 
 class UIRequestHandler(SimpleHTTPRequestHandler):
     router = ModelRouter()
-    workspace = Path("workspace").resolve()
+    workspace = (ROOT_DIR / "workspace").resolve()
 
     def do_GET(self):
         parsed_url = urlparse(self.path)
         path = parsed_url.path
+        query_params = parse_qs(parsed_url.query)
 
         if path in ("/", "/index.html"):
-            index_path = Path(__file__).resolve().parent / "ui" / "index.html"
+            index_path = ROOT_DIR / "ui" / "index.html"
             try:
                 content = index_path.read_text(encoding="utf-8")
                 response_bytes = content.encode("utf-8")
@@ -45,8 +51,9 @@ class UIRequestHandler(SimpleHTTPRequestHandler):
             self.send_response(204)
             self.end_headers()
             return
-        
+
         elif path == "/api/status":
+            load_env(ROOT_DIR / ".env")
             policy = PolicyEngine(self.workspace)
             locks = policy.load_locks()
             locked_count = len(locks)
@@ -56,6 +63,9 @@ class UIRequestHandler(SimpleHTTPRequestHandler):
                 "version": "3.0",
                 "workspace": str(self.workspace),
                 "locked_count": locked_count,
+                "locked_files": locked_count,
+                "active_tier": getattr(self.router, "active_tier_label", "Hazır"),
+                "quota": self.router.quota.get_summary(),
                 "providers": provider_statuses
             })
             return
@@ -99,7 +109,7 @@ class UIRequestHandler(SimpleHTTPRequestHandler):
             if not file_path_param:
                 self.send_json({"error": "Path parameter required"}, status=400)
                 return
-            
+
             target_path = (self.workspace / file_path_param).resolve()
             try:
                 target_path.relative_to(self.workspace)
@@ -143,16 +153,14 @@ class UIRequestHandler(SimpleHTTPRequestHandler):
                     pass
 
             current_state = "IDLE"
-            active_model = "claude-3-5-sonnet"
+            active_model = getattr(self.router, "active_tier_label", "gemini-2.5-flash")
             if events:
                 for ev in reversed(events):
                     if ev.get("type") in ("task_started", "agent_planning", "agent_execution_step", "verification_failed", "task_completed", "task_failed", "task_rolled_back"):
                         data = ev.get("data", {})
                         if "state" in data:
                             current_state = data["state"]
-                        elif ev.get("type") == "task_started":
-                            current_state = "PLANNING"
-                        elif ev.get("type") == "agent_planning":
+                        elif ev.get("type") in ("task_started", "agent_planning"):
                             current_state = "PLANNING"
                         elif ev.get("type") == "agent_execution_step":
                             current_state = "EXECUTING"
@@ -183,32 +191,37 @@ class UIRequestHandler(SimpleHTTPRequestHandler):
 
         elif path == "/api/files":
             files = []
+            ignored_dirs = {".git", ".agent", "__pycache__", ".venv", "node_modules"}
             if self.workspace.exists():
-                for p in self.workspace.glob("**/*"):
-                    if p.is_file() and ".agent" not in p.parts:
-                        files.append(str(p.relative_to(self.workspace)))
-            
+                for p in sorted(self.workspace.glob("**/*")):
+                    if p.is_file() and not any(part in ignored_dirs for part in p.parts):
+                        files.append(str(p.relative_to(self.workspace)).replace("\\", "/"))
+
             ast_summary = ASTSymbolExtractor.summarize_codebase(self.workspace)
             self.send_json({"files": files, "ast_summary": ast_summary})
             return
 
         elif path == "/api/run-tests":
             try:
-                # Test faz1 ve faz2 yi çalıştır
-                result = subprocess.run(["python", "test_faz1.py"], capture_output=True, text=True, timeout=30)
-                out = result.stdout + "\n" + result.stderr
-                self.send_json({"status": "completed", "output": out})
+                outputs = []
+                for test_file in ["test_faz1.py", "test_faz2.py", "test_faz3.py", "test_faz4.py"]:
+                    if (ROOT_DIR / test_file).exists():
+                        res = subprocess.run(
+                            ["python", str(ROOT_DIR / test_file)],
+                            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=45
+                        )
+                        outputs.append(f"=== {test_file} ===\n{res.stdout}\n{res.stderr}".strip())
+                self.send_json({"status": "completed", "output": "\n\n".join(outputs)})
             except Exception as e:
                 self.send_json({"status": "error", "output": str(e)}, status=500)
             return
 
-        # Statik dosyalar için normal sunucu
         return super().do_GET()
 
     def do_POST(self):
         parsed_url = urlparse(self.path)
         path = parsed_url.path
-        
+
         content_length = int(self.headers.get('Content-Length', 0))
         body = self.rfile.read(content_length)
         try:
@@ -217,11 +230,16 @@ class UIRequestHandler(SimpleHTTPRequestHandler):
             data = {}
 
         if path == "/api/chat":
+            load_env(ROOT_DIR / ".env")
             capability = data.get("capability", "code")
-            prompt = data.get("prompt", "Hello")
+            prompt = data.get("prompt") or data.get("message") or "Hello"
             try:
                 response = self.router.call_model(capability, prompt)
-                self.send_json({"status": "success", "response": response, "provider": capability})
+                self.send_json({
+                    "status": "success",
+                    "response": response,
+                    "provider": getattr(self.router, "active_tier_label", capability)
+                })
             except Exception as e:
                 self.send_json({"status": "error", "response": str(e)}, status=500)
             return
@@ -229,7 +247,7 @@ class UIRequestHandler(SimpleHTTPRequestHandler):
         elif path == "/api/run-task":
             goal = data.get("goal", "Default task")
             target_dir = data.get("target_dir", str(self.workspace))
-            
+
             def run_task_background():
                 try:
                     ws = Path(target_dir).resolve()
@@ -266,7 +284,6 @@ class UIRequestHandler(SimpleHTTPRequestHandler):
         self.wfile.write(response_bytes)
 
     def log_message(self, format, *args):
-        # Konsol kirliliğini azaltmak için sessizleştir veya özelleştir
         print(f"[UI Server] {self.address_string()} - - {format%args}")
 
 
