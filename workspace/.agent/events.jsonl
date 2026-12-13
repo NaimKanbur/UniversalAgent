@@ -647,3 +647,10 @@
 {"timestamp": "2026-12-13T15:59:05.318855Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
 {"timestamp": "2026-12-13T16:00:57.530250Z", "type": "task_started", "data": {"task_id": "task_run_01", "goal": "Run test summary"}}
 {"timestamp": "2026-12-13T16:00:57.530678Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-13T16:00:57.885335Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_run_01", "commit_hash": "e1ff7bf5dd82fb46559427c888af58fc7f6e4d18"}}
+{"timestamp": "2026-12-13T16:00:57.885749Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T16:00:57.894131Z", "type": "verification_failed", "data": {"step": 1, "error": "Test Çalıştırılamadı (Bütünlük İhlali): Gate Protokolü Reddi (C:\\Users\\Paprika\\Desktop\\UniversalAgent\\workspace\\test_dummy_run.py): Anti-Cheat İhlali: Sahte unittest assertion (`assertTrue(True)`) tespit edildi.", "dead_loop": false}}
+{"timestamp": "2026-12-13T16:00:57.894574Z", "type": "agent_execution_step", "data": {"step": 2, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T16:00:57.895160Z", "type": "verification_failed", "data": {"step": 2, "error": "Test Çalıştırılamadı (Bütünlük İhlali): Gate Protokolü Reddi (C:\\Users\\Paprika\\Desktop\\UniversalAgent\\workspace\\test_dummy_run.py): Anti-Cheat İhlali: Sahte unittest assertion (`assertTrue(True)`) tespit edildi.", "dead_loop": false}}
+{"timestamp": "2026-12-13T16:00:57.895420Z", "type": "task_failed", "data": {"reason": "max_steps_reached"}}
+{"timestamp": "2026-12-13T21:16:50.934033Z", "type": "test_event", "data": {"detail": "faz1 test"}}
