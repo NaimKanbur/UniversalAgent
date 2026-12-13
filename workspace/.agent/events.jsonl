@@ -538,3 +538,11 @@
 {"timestamp": "2026-12-13T12:40:16.954469Z", "type": "test_event", "data": {"detail": "faz1 test"}}
 {"timestamp": "2026-12-13T12:40:16.983472Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
 {"timestamp": "2026-12-13T12:40:16.983838Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-13T12:40:17.059944Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-13T12:40:17.060261Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-13T12:40:17.226516Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_e2e_01", "error": ""}}
+{"timestamp": "2026-12-13T12:40:17.227050Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T12:40:17.285788Z", "type": "git_commit", "data": {"message": "Initial commit for sample.py", "commit_hash": "e44ececac064c91d8ea9b71cd70f10a8df2af103"}}
+{"timestamp": "2026-12-13T12:40:17.333654Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_faz4_01", "error": ""}}
+{"timestamp": "2026-12-13T12:40:17.334098Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T12:40:17.400944Z", "type": "git_rollback_error", "data": {"target": "e44ececac064c91d8ea9b71cd70f10a8df2af103", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
