@@ -417,3 +417,5 @@
 {"timestamp": "2026-12-13T06:38:55.872258Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
 {"timestamp": "2026-12-13T06:38:55.948191Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_e2e_01", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
 {"timestamp": "2026-12-13T06:38:55.948691Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T06:38:56.575158Z", "type": "git_rollback", "data": {"target": "af8fd24087b6698b8692697228cc8e82df0d6636", "output": "HEAD is now at af8fd24 Initial commit for sample.py"}}
+{"timestamp": "2026-12-13T06:52:26.159984Z", "type": "test_event", "data": {"detail": "faz1 test"}}
