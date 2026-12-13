@@ -765,3 +765,6 @@
 {"timestamp": "2026-12-13T21:46:50.010543Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
 {"timestamp": "2026-12-13T21:46:51.067866Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_e2e_01", "commit_hash": "a7749ee9766d9344ca970dcd00926a9bebbb418d"}}
 {"timestamp": "2026-12-13T21:46:51.068410Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T21:46:51.690304Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "b3c7828e9ad1876f743dbd10fc5fff40d6e030fa"}}
+{"timestamp": "2026-12-13T21:46:51.690856Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-13T21:48:43.222824Z", "type": "test_event", "data": {"detail": "faz1 test"}}
