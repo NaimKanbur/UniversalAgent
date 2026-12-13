@@ -727,3 +727,5 @@
 {"timestamp": "2026-12-13T21:33:28.369181Z", "type": "git_rollback", "data": {"target": "ae4feafff2a88e134b5eee24dd683961e9c59fb6", "output": "HEAD is now at ae4feaf Initial commit for sample.py"}}
 {"timestamp": "2026-12-13T21:33:28.689596Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
 {"timestamp": "2026-12-13T21:33:28.690180Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-13T21:33:29.400917Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_e2e_01", "commit_hash": "38fc461892bd660edfe5d6c2d2b9a5b68c34fb7c"}}
+{"timestamp": "2026-12-13T21:33:29.401654Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
