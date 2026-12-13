@@ -640,3 +640,6 @@
 {"timestamp": "2026-12-13T15:59:04.161750Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Ollama Worker (mock-claude-3-5-sonnet / Local LLM)]: Executed code step."}}
 {"timestamp": "2026-12-13T15:59:04.186102Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
 {"timestamp": "2026-12-13T15:59:04.186854Z", "type": "agent_planning", "data": {"response": "[Simulated Gemini/DeepSeek Reasoning (mock-deepseek-r1)]: Plan generated successfully for goal."}}
+{"timestamp": "2026-12-13T15:59:04.639806Z", "type": "git_commit_error", "data": {"message": "Task task_e2e_01 completed successfully", "error": ""}}
+{"timestamp": "2026-12-13T15:59:04.640545Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-13T15:59:04.726639Z", "type": "git_rollback", "data": {"target": "c885a565b04b26916adc0ee73e636ac56089371e", "output": "HEAD is now at c885a56 Initial commit for sample.py"}}
