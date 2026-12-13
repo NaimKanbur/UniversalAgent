@@ -527,3 +527,6 @@
 {"timestamp": "2026-12-13T12:02:31.934855Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
 {"timestamp": "2026-12-13T12:02:31.964213Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_e2e_01", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
 {"timestamp": "2026-12-13T12:02:31.965183Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T12:02:32.426547Z", "type": "git_rollback", "data": {"target": "97a0e4b172285d3a537c14dabc5c94c483498413", "output": "HEAD is now at 97a0e4b Initial commit for sample.py"}}
+{"timestamp": "2026-12-13T12:02:32.476812Z", "type": "git_commit_error", "data": {"message": "Task task_e2e_01 completed successfully", "error": ""}}
+{"timestamp": "2026-12-13T12:02:32.477708Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
