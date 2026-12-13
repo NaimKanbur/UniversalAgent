@@ -907,3 +907,5 @@
 {"timestamp": "2026-12-13T22:49:59.615027Z", "type": "agent_planning", "data": {"response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
 {"timestamp": "2026-12-13T22:50:00.110531Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_faz4_01", "commit_hash": "3ad48e2b2ef27d21d9db6b3bcf3db7ed7b804009"}}
 {"timestamp": "2026-12-13T22:50:00.111316Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T22:50:00.776795Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "d1401cbc901002e15fc4e46597d0ca24b19de51f"}}
+{"timestamp": "2026-12-13T22:50:00.777352Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
