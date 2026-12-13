@@ -4,13 +4,13 @@
 - **Tamamlanan Görevler:** 0
 - **Devam Eden Görevler:** 1
 - **Kilitli Dosyalar (`@LOCKED` / Kilitli):** 1
-- **Toplam Harcanan Token:** 300
-- **Sistem Durumu:** `EXECUTING`
+- **Toplam Harcanan Token:** 424
+- **Sistem Durumu:** `VERIFYING`
 
 ## 📋 Görev Tablosu
 | Görev ID | Açıklama / Hedef | Sorumlu Model | Harcanan Token | Durum |
 | :--- | :--- | :--- | :--- | :--- |
-| `task_faz4_01` | Test progress summary and hierarchy orchestration | Gemini Manager / Groq Worker | 300 | **EXECUTING** |
+| `task_faz4_01` | Test progress summary and hierarchy orchestration | Gemini Manager / Groq Worker | 424 | **VERIFYING** |
 
 ## 🔒 Son Yapılan Değişiklikler & Kilitli Dosyalar (`@LOCKED`)
 - `@LOCKED` Kilitli Dosya: `PROGRESS_SUMMARY.md`
