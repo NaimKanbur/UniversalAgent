@@ -215,10 +215,11 @@ class ModelRouter:
             if not self.quota.is_available(prov, mid):
                 continue
             if prov == "gemini" and statuses["Gemini"]["configured"]:
-                return step
+                return {**step, "name": mid, "capabilities": [capability, "reasoning", "complex", "code", "fast", "cheap"]}
             if prov == "groq" and statuses["Groq"]["configured"]:
-                return step
-        return {"name": "mock-claude-3-5-sonnet", "provider": "mock", "model_id": "mock-claude-3-5-sonnet"}
+                return {**step, "name": mid, "capabilities": [capability, "reasoning", "complex", "code", "fast", "cheap"]}
+        caps = [capability, "reasoning", "complex", "code", "fast", "cheap"]
+        return {"name": "mock-claude-3-5-sonnet", "provider": "mock", "model_id": "mock-claude-3-5-sonnet", "capabilities": caps}
 
     def _call_gemini_api(self, model_id: str, prompt: str, system_prompt: str = "") -> str:
         api_key = os.environ.get("GEMINI_API_KEY", "")
