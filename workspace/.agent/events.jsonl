@@ -928,3 +928,6 @@
 {"timestamp": "2026-12-13T23:15:27.120045Z", "type": "test_event", "data": {"detail": "faz1 test"}}
 {"timestamp": "2026-12-13T23:15:27.660864Z", "type": "git_rollback", "data": {"target": "b9e173124b9810b3dbe1703e94afdc57adc7473a", "output": "HEAD is now at b9e1731 Initial commit for sample.py"}}
 {"timestamp": "2026-12-13T23:17:04.535171Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-13T23:17:04.871437Z", "type": "git_commit", "data": {"message": "Initial commit for sample.py", "commit_hash": "aa65d40a06be22d6383e3cced5700ee4a539c3bf"}}
+{"timestamp": "2026-12-13T23:17:05.392612Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-13T23:17:05.393023Z", "type": "agent_planning", "data": {"response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
