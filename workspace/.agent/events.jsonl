@@ -896,3 +896,6 @@
 {"timestamp": "2026-12-13T22:48:08.362542Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "975309647d2fb8e90b92fb2a229f8797a7d7abb8"}}
 {"timestamp": "2026-12-13T22:48:08.363024Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
 {"timestamp": "2026-12-13T22:49:54.968310Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-13T22:49:55.625941Z", "type": "git_rollback", "data": {"target": "0262e3d80649e03a8ee2df4f14a86df96109fc99", "output": "HEAD is now at 0262e3d Initial commit for sample.py"}}
+{"timestamp": "2026-12-13T22:49:56.039298Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-13T22:49:56.039662Z", "type": "agent_planning", "data": {"response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
