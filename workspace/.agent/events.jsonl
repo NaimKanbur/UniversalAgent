@@ -405,3 +405,15 @@
 {"timestamp": "2026-12-12T22:58:48.364234Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "44a6c00df4fd73b8ca532e685e1eb83f6bdb7506"}}
 {"timestamp": "2026-12-12T22:58:48.364649Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
 {"timestamp": "2026-12-12T23:00:40.868243Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-12T23:00:41.655871Z", "type": "git_rollback", "data": {"target": "19b64368e60eecef2b9242310871c3a9ea1ab4ea", "output": "HEAD is now at 19b6436 Initial commit for sample.py"}}
+{"timestamp": "2026-12-12T23:00:41.764789Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "bdaaf3c3cdba3bb072a2e0c5a477694a8dae7cf3"}}
+{"timestamp": "2026-12-12T23:00:41.765289Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-13T06:38:55.798329Z", "type": "test_event", "data": {"detail": "faz1 test"}}
+{"timestamp": "2026-12-13T06:38:55.831550Z", "type": "task_started", "data": {"task_id": "task_e2e_01", "goal": "Verify math calculation"}}
+{"timestamp": "2026-12-13T06:38:55.831828Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-13T06:38:55.838349Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-13T06:38:55.838696Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
+{"timestamp": "2026-12-13T06:38:55.871738Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_faz4_01", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
+{"timestamp": "2026-12-13T06:38:55.872258Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T06:38:55.948191Z", "type": "git_commit_error", "data": {"message": "Pre-execution commit for task task_e2e_01", "error": "fatal: Unable to create 'C:/Users/Paprika/Desktop/UniversalAgent/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}}
+{"timestamp": "2026-12-13T06:38:55.948691Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
