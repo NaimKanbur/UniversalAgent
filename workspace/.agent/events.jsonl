@@ -581,3 +581,8 @@
 {"timestamp": "2026-12-13T14:03:31.271910Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
 {"timestamp": "2026-12-13T14:03:31.333372Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_faz4_01", "commit_hash": "1982a3609e4b8e3b0f3add59c694776ebf2063e9"}}
 {"timestamp": "2026-12-13T14:03:31.333760Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T14:03:31.751450Z", "type": "git_commit_error", "data": {"message": "Task task_faz4_01 completed successfully", "error": ""}}
+{"timestamp": "2026-12-13T14:03:31.752067Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-13T14:03:31.786280Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "1f2eb9bd663a370b36a2e5ee765fbf634b714143"}}
+{"timestamp": "2026-12-13T14:03:31.786654Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-13T14:10:18.037112Z", "type": "test_event", "data": {"detail": "faz1 test"}}
