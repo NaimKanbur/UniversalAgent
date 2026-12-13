@@ -615,3 +615,6 @@
 {"timestamp": "2026-12-13T15:39:04.613985Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
 {"timestamp": "2026-12-13T15:39:04.614306Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
 {"timestamp": "2026-12-13T15:39:04.996720Z", "type": "git_rollback", "data": {"target": "6376800b66eba3e56217b53832ca7ee7b9cb7557", "output": "HEAD is now at 6376800 Initial commit for sample.py"}}
+{"timestamp": "2026-12-13T15:39:05.399119Z", "type": "git_commit", "data": {"message": "Task task_faz4_01 completed successfully", "commit_hash": "7cd8c3507045886dcacfb95410586badb5700979"}}
+{"timestamp": "2026-12-13T15:39:05.399530Z", "type": "task_completed", "data": {"task_id": "task_faz4_01", "steps": 1}}
+{"timestamp": "2026-12-13T15:44:57.825104Z", "type": "test_event", "data": {"detail": "faz1 test"}}
