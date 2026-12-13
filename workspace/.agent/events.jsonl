@@ -659,3 +659,7 @@
 {"timestamp": "2026-12-13T21:16:52.218895Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
 {"timestamp": "2026-12-13T21:16:52.854663Z", "type": "git_commit", "data": {"message": "Pre-execution commit for task task_e2e_01", "commit_hash": "b5503093435a8a4ad8645595e8747662172c6f83"}}
 {"timestamp": "2026-12-13T21:16:52.854989Z", "type": "agent_execution_step", "data": {"step": 1, "response": "[Simulated Code/Fast (mock-claude-3-5-sonnet)]: Executed."}}
+{"timestamp": "2026-12-13T21:16:53.521086Z", "type": "git_commit", "data": {"message": "Task task_e2e_01 completed successfully", "commit_hash": "e5ed1511efe021322e7b6b685b0b3840d67e20d8"}}
+{"timestamp": "2026-12-13T21:16:53.521632Z", "type": "task_completed", "data": {"task_id": "task_e2e_01", "steps": 1}}
+{"timestamp": "2026-12-13T21:16:55.454762Z", "type": "task_started", "data": {"task_id": "task_faz4_01", "goal": "Test progress summary and hierarchy orchestration"}}
+{"timestamp": "2026-12-13T21:16:55.484392Z", "type": "agent_planning", "data": {"response": "[Simulated DeepSeek Reasoning (mock-deepseek-r1)]: Analyzed goal."}}
